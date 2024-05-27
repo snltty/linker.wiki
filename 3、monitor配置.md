@@ -13,6 +13,11 @@
   "Name": "DESKTOP-1RSJ",
   //所在分组
   "GroupId": "snltty",
+  //共享数据
+  "ShareMemoryKey": "cmonitor/share",
+  "ShareMemoryCount": 100,
+  "ShareMemorySize": 1024,
+ 
   //中继服务器列表
   "Relay": {
     "Servers": [{ "Name": "默认", "Type": 0, "SecretKey": "snltty", "Host": "127.0.0.1:1802", "Disabled": false }]
