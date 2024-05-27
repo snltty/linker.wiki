@@ -20,7 +20,7 @@
   "Forward": { "Forwards": []},
   //中继服务器列表
   "Relay": {
-    "Servers": [ { "Name": "默认", "Type": 0, "SecretKey": "snltty", "Host": "127.0.0.1:1802", "Disabled": false } ]
+    "Servers": [{ "Name": "默认", "Type": 0, "SecretKey": "snltty", "Host": "127.0.0.1:1802", "Disabled": false }]
   },
   //打洞配置
   "Tunnel": {
