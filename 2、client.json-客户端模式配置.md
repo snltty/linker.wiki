@@ -6,12 +6,14 @@
 {
   //信标服务器列表
   "Servers": [ {"Name": "默认","Host": "127.0.0.1:1802"}],
+  //当前使用的信标服务器
+  "Server": "127.0.0.1:1802",
+
   //设备名
   "Name": "DESKTOP-1RSJ",
   //所在分组
   "GroupId": "snltty",
-  //当前使用的信标服务器
-  "Server": "127.0.0.1:1802",
+  
   //客户端管理接口
   "CApi": { "ApiPort": 1803, "ApiPassword": "snltty", "WebPort": 1804, "WebRoot": "./web-client/"},
   //端口转发列表
