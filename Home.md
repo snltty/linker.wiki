@@ -8,7 +8,13 @@
 2. 有哪些端口不想监听，设置为 0 即可
 
 ## 运行流程(仅network发布模式)
+
+仅第一次运行时需要修改这些配置
+
 1. 修改 common.json，确定你想运行在哪个模式下
-2. 有client模式，则可酌情修改client.json
-3. 有server模式，则可酌情修改server.json
+2. 运行程序，让其自动生成其它配置文件
+3. 关闭程序
+4. 有client模式，则可酌情修改client.json
+5. 有server模式，则可酌情修改server.json
+6. 重新运行
 
