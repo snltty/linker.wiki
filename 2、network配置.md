@@ -1,4 +1,4 @@
-## client.json 客户端模式配置
+## client.json 客户端配置
 
 一般来说，只需要修改  **CApi** 和 **打洞加密证书**，其它的，都可以在管理界面中修改
 
@@ -42,5 +42,20 @@
   },
   //虚拟网卡
   "Tuntap": { "IP": "0.0.0.0", "LanIPs": [], "Running": false }
+}
+```
+
+## server.json 服务端配置
+```
+{
+  //中继加密秘钥，当客户端与服务端秘钥不一致时，无法使用中继
+  "Relay": {
+    "SecretKey": "snltty"
+  },
+  //监听端口
+  "ServicePort": 1802,
+  //加密证书
+  "Certificate": "./snltty.pfx",
+  "Password": "snltty"
 }
 ```
