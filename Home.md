@@ -17,3 +17,17 @@
 5. 有server模式，则可酌情修改server.json
 6. 重新运行
 
+## linux 安装 msquic
+
+debian/12  可以替换为具体的系统和版本
+```
+ apt update \
+    && apt-get install -y --no-install-recommends curl \
+    && curl -sSL -O https://packages.microsoft.com/config/debian/12/packages-microsoft-prod.deb \
+    && dpkg -i packages-microsoft-prod.deb \
+    && rm packages-microsoft-prod.deb \
+    && apt-get update \
+    && apt-get install -y libmsquic \
+    && apt-get purge -y --auto-remove wget && apt-get clean && rm -rf /var/lib/apt/lists/*
+```
+
