@@ -1,5 +1,7 @@
 ## client.json 客户端配置
 
+如果你不使用monitor，不必理会
+
 一般来说，只需要修改  **Name** 、**GroupId**、**加密证书**
 
 ```
