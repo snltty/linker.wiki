@@ -17,7 +17,9 @@
 5. 有server模式，则可酌情修改server.json
 6. 重新运行
 
-## linux 安装 msquic
+## msquic
+1. win11+
+2. linux
 
 debian/12  可以替换为具体的系统和版本
 ```
