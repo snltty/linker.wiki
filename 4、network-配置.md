@@ -13,7 +13,6 @@
   "Relay": {
     "Certificate": "./snltty.pfx",
     "Password": "snltty"
-
   },
   //打洞配置
   "Tunnel": {
