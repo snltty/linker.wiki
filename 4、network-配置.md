@@ -7,19 +7,11 @@
   "Name": "DESKTOP-1RSJ",
   //所在分组
   "GroupId": "snltty",
+  //对端通信加密证书
+  "Certificate": "./snltty.pfx",
+  "Password": "snltty"
   //客户端管理接口
-  "CApi": { "ApiPort": 1803, "ApiPassword": "snltty", "WebPort": 1804, "WebRoot": "./web-client/"},
-  //中继配置
-  "Relay": {
-    "Certificate": "./snltty.pfx",
-    "Password": "snltty"
-  },
-  //打洞配置
-  "Tunnel": {
-    //加密证书
-    "Certificate": "./snltty.pfx",
-    "Password": "snltty"
-  }
+  "CApi": { "ApiPort": 1803, "ApiPassword": "snltty", "WebPort": 1804, "WebRoot": "./web-client/"}
 }
 ```
 
