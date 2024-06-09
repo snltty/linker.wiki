@@ -6,11 +6,8 @@
 
 ```
 {
-  //信标服务器列表
-  "Servers": [ {"Name": "默认","Host": "127.0.0.1:1802"}],
   //当前使用的信标服务器
   "Server": "127.0.0.1:1802",
-
   //设备名
   "Name": "DESKTOP-1RSJ",
   //所在分组
@@ -19,28 +16,17 @@
   "ShareMemoryKey": "cmonitor/share",
   "ShareMemoryCount": 100,
   "ShareMemorySize": 1024,
- 
-  //中继服务器列表
-  "Relay": {
-    "Servers": [{ "Name": "默认", "Type": 0, "SecretKey": "snltty", "Host": "127.0.0.1:1802", "Disabled": false }]
+   //中继配置
+   "Relay": {
+    "Certificate": "./snltty.pfx",
+    "Password": "snltty"
   },
+
   //打洞配置
   "Tunnel": {
-    //外网端口服务器列表
-    "Servers": [ { "Name": "默认", "Type": 0,  "Host": "127.0.0.1:1802", "Disabled": false }],
-    "RouteLevelPlus": 0,
     //加密证书
     "Certificate": "./snltty.pfx",
-    "Password": "snltty",
-     //打洞协议
-    "TunnelTransports": [
-      {
-        "Name": "TcpNutssb",
-        "Label": "TCP、基于低TTL",
-        "ProtocolType": "Tcp",
-        "Disabled": false
-      }
-    ]
+    "Password": "snltty"
   }
 }
 ```
