@@ -12,22 +12,13 @@
   "Name": "DESKTOP-1RSJ",
   //所在分组
   "GroupId": "snltty",
+  //对端通信加密
+  "Certificate": "./snltty.pfx",
+   "Password": "snltty"
   //共享数据
   "ShareMemoryKey": "cmonitor/share",
   "ShareMemoryCount": 100,
-  "ShareMemorySize": 1024,
-   //中继配置
-   "Relay": {
-    "Certificate": "./snltty.pfx",
-    "Password": "snltty"
-  },
-
-  //打洞配置
-  "Tunnel": {
-    //加密证书
-    "Certificate": "./snltty.pfx",
-    "Password": "snltty"
-  }
+  "ShareMemorySize": 1024
 }
 ```
 
