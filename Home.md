@@ -19,7 +19,7 @@
 
 ## msquic
 1. 默认仅支持 win11+、linux <a target="_blank" href="https://github.com/dotnet/runtime/tree/main/src/libraries/System.Net.Quic">官方库说明</a>
-2. 如果目录下存在 **msquic-openssl.dll**，在win10下，删除 **msquic.dll**，然后将 **msquic-openssl.dll** 更名为**msquic.dll**，这或许能让win10支持msqui
+2. 如果目录下存在 **msquic-openssl.dll**，在win10下，删除 **msquic.dll**，然后将 **msquic-openssl.dll** 更名为**msquic.dll**，这或许能让win10支持msquic
 3. linux安装命令，debian/12  可以替换为具体的系统和版本
 ```
  apt update \
