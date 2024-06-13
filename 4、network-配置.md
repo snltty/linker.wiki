@@ -20,9 +20,7 @@
 {
   //中继加密秘钥，当客户端与服务端秘钥不一致时，无法使用中继
   "Relay": {
-    "SecretKey": "snltty",
-    "GuestRelay": false,  //是否允许游客中继，当秘钥不对时为游客
-    "GuestRelayLmit": 102400 //游客中继限速  byte/s
+    "SecretKey": "snltty"
   },
   //监听端口
   "ServicePort": 1802,
