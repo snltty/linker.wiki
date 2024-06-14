@@ -26,6 +26,17 @@
   "ServicePort": 1802,
   //加密证书
   "Certificate": "./snltty.pfx",
-  "Password": "snltty"
+  "Password": "snltty",
+  "SForward": {
+    //服务器代理秘钥
+    "SecretKey": "snltty",
+    //网页端口，可以根据域名区分不同客户端
+    "WebPort": 8088,
+    //隧道端口范围，根据不同端口区分不同客户端
+    "TunnelPortRange": [
+      10000,
+      60000
+    ]
+  },
 }
 ```
